@@ -1,0 +1,18 @@
+# Install / runtime leftovers
+kalighost.out
+*.deb
+*.tar.gz
+*.zip
+greenclip
+nvim-linux-x86_64/
+nvim-linux64/
+
+# Runtime wallpaper cache
+images/tmp/
+
+# Editor / OS junk
+.DS_Store
+*~
+*.swp
+.idea/
+.vscode/

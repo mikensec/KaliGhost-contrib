@@ -60,12 +60,15 @@ https://github.com/user-attachments/assets/6a4bc5f0-91ce-44d6-9548-bca08edd6635
 ## `💾` Installation
 Clone the repo `git clone https://github.com/StrinGhost/KaliGhost.git && cd KaliGhost`
 
-Simply `chmod +x install.sh` the installation script if it isn't already marked as executable and then just run it with `./install.sh`. 
+Simply `chmod +x install.sh` the installation script if it isn't already marked as executable and then just run it with `./install.sh` **as a normal user** (not root). The script will ask for your sudo password when needed.
 
 #### **One Command Setup for Lazy Sloths🦥**
 ```bash
 git clone https://github.com/StrinGhost/KaliGhost.git && cd KaliGhost && ./install.sh
 ```
+
+>[!Warning]
+>`gh` is **not** in Kali's apt repositories. The installer installs GitHub CLI from the official GitHub release (or their apt repo as fallback). Do **not** run `./install.sh` with `sudo` / as root.
 
 After successfully installing everything, make sure you reboot your system.
 After Rebooting, in Login Menu select `i3` from the drop-down list and log in.

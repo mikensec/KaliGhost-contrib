@@ -64,9 +64,18 @@ zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu no
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls $realpath'
 
+# Prefer user local bins (e.g. bat -> batcat shim) over /usr/sbin bacula bat
+export PATH="$HOME/.local/bin:$PATH"
+
 # Aliases
 alias ls="eza"
-alias cat="bat"
+# Debian/Kali renames bat -> batcat; /usr/sbin/bat is bacula, not sharkdp/bat
+if command -v batcat >/dev/null 2>&1; then
+  alias bat="batcat"
+  alias cat="batcat"
+elif command -v bat >/dev/null 2>&1; then
+  alias cat="bat"
+fi
 
 alias msf="msfconsole"
 alias sploit="searchsploit"
